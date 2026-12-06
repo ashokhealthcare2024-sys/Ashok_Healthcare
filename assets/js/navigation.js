@@ -195,6 +195,10 @@
 
   function mountLayout() {
     var headerMount = document.getElementById("site-header");
+    var mainContent = document.querySelector("main");
+    if (headerMount && mainContent && (mainContent.compareDocumentPosition(headerMount) & Node.DOCUMENT_POSITION_FOLLOWING)) {
+      mainContent.parentNode.insertBefore(headerMount, mainContent);
+    }
     if (headerMount && !headerMount.children.length) {
       headerMount.innerHTML = HEADER_HTML;
     }
