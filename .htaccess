@@ -1,3 +1,5 @@
 Options -Indexes
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
+RedirectMatch 301 ^/gallery/?$ /about-us/gallery.html
+RedirectMatch 301 ^/home/?$ /
