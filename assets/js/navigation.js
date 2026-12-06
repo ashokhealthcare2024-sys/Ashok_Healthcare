@@ -35,7 +35,7 @@
               '<li class="nav-item"><a class="nav-link" data-nav="home" href="' + BASE + '">Home</a></li>' +
               '<li class="nav-item"><a class="nav-link" data-nav="about-us" href="' + BASE + 'about-us/">About Us</a></li>' +
               '<li class="nav-item dropdown position-static">' +
-                '<a class="nav-link dropdown-toggle" data-nav="services" href="' + BASE + 'services/" id="servicesDropdown" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">Services</a>' +
+                '<a class="nav-link dropdown-toggle" data-nav="services" href="' + BASE + 'services/" id="servicesDropdown" aria-expanded="false">Services</a>' +
                 '<div class="dropdown-menu mega-menu" aria-labelledby="servicesDropdown">' +
                   '<div class="row g-2">' +
                     '<div class="col-lg-4">' +
