@@ -94,21 +94,6 @@
     '</header>';
 
   var FOOTER_HTML =
-    '<section class="cta-band">' +
-      '<div class="container">' +
-        '<div class="row align-items-center g-4">' +
-          '<div class="col-lg-6">' +
-            '<h2 class="fw-bold h3 mb-2">Need Professional Healthcare Support at Home?</h2>' +
-            '<p class="mb-0" style="color:#CFEEF8">Talk to our Bengaluru team today — availability, qualifications and pricing confirmed transparently.</p>' +
-          '</div>' +
-          '<div class="col-lg-6 d-flex flex-wrap gap-2 justify-content-lg-end cta-btns">' +
-            '<a href="tel:+917829753538" class="btn btn-light fw-bold rounded-3 px-4 py-2"><i class="bi bi-telephone-fill me-2"></i>Call Now</a>' +
-            '<a href="' + defaultWa + '" target="_blank" rel="noopener" class="btn btn-wa"><i class="bi bi-whatsapp"></i>WhatsApp Now</a>' +
-            '<a href="' + BASE + 'contact-us/" class="btn btn-outline-light fw-bold rounded-3 px-4 py-2">Request a Callback</a>' +
-          '</div>' +
-        '</div>' +
-      '</div>' +
-    '</section>' +
     '<footer class="footer-ah pt-5 pb-4">' +
       '<div class="container">' +
         '<div class="row g-4 pb-4 border-bottom border-white border-opacity-10">' +
