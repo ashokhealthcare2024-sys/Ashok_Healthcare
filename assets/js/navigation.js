@@ -108,7 +108,7 @@
               '<a href="tel:+917829753538" aria-label="Phone Call" class="btn btn-outline-light btn-sm rounded-circle" style="display:grid;place-items:center;width:40px;height:40px;padding:0"><i class="bi bi-telephone-fill"></i></a>' +
             '</div>' +
           '</div>' +
-          '<div class="col-lg-2 col-md-6 col-6">' +
+          '<div class="col-lg-2 col-md-6">' +
             '<h6>Quick Links</h6>' +
             '<a href="' + BASE + '">Home</a>' +
             '<a href="' + BASE + 'about-us/">About Us</a>' +
@@ -121,7 +121,7 @@
             '<a href="' + BASE + 'about-us/careers/">Careers</a>' +
             '<a href="' + BASE + 'contact-us/">Contact Us</a>' +
           '</div>' +
-          '<div class="col-lg-3 col-md-6 col-6">' +
+          '<div class="col-lg-3 col-md-6">' +
             '<h6>Healthcare Services</h6>' +
             '<a href="' + BASE + 'services/home-nursing/">Professional Home Nursing</a>' +
             '<a href="' + BASE + 'services/home-icu/">Home ICU &amp; Critical Care</a>' +
@@ -142,10 +142,10 @@
             '<a href="' + BASE + 'medical-equipment/patient-monitor/">Patient Monitors</a>' +
             '<a href="' + BASE + 'medical-equipment/wheelchair/">Wheelchairs</a>' +
             '<a href="' + BASE + 'medical-equipment/suction-machine/">Suction Machines</a>' +
-            '<p class="mt-3 mb-1" style="font-size:.9rem"><i class="bi bi-telephone-fill me-2" style="color:#5EEAD4"></i>Phone: <a href="tel:+917829753538" class="inline-link text-white">+91 78297 53538</a></p>' +
-            '<p class="mb-1" style="font-size:.9rem"><i class="bi bi-whatsapp me-2" style="color:#5EEAD4"></i>WhatsApp: <a href="https://wa.me/917829753538" target="_blank" rel="noopener" class="inline-link text-white">+91 78297 53538</a></p>' +
-            '<p class="mb-1" style="font-size:.9rem"><i class="bi bi-envelope me-2" style="color:#5EEAD4"></i>Enquiries: <a href="' + BASE + 'contact-us/" class="inline-link text-white">Online Enquiry Form</a></p>' +
-            '<p class="mb-0" style="font-size:.9rem"><i class="bi bi-geo-alt me-2" style="color:#5EEAD4"></i>Yeshwanthpur, Bengaluru, Karnataka</p>' +
+            '<p class="footer-contact-item mt-3 mb-1" style="font-size:.9rem"><i class="bi bi-telephone-fill me-2" style="color:#5EEAD4"></i><span>Phone: <a href="tel:+917829753538" class="inline-link text-white">+91 78297 53538</a></span></p>' +
+            '<p class="footer-contact-item mb-1" style="font-size:.9rem"><i class="bi bi-whatsapp me-2" style="color:#5EEAD4"></i><span>WhatsApp: <a href="https://wa.me/917829753538" target="_blank" rel="noopener" class="inline-link text-white">+91 78297 53538</a></span></p>' +
+            '<p class="footer-contact-item mb-1" style="font-size:.9rem"><i class="bi bi-envelope me-2" style="color:#5EEAD4"></i><span>Enquiries: <a href="' + BASE + 'contact-us/" class="inline-link text-white">Online Enquiry Form</a></span></p>' +
+            '<p class="footer-contact-item mb-0" style="font-size:.9rem"><i class="bi bi-geo-alt me-2" style="color:#5EEAD4"></i><span>Yeshwanthpur, Bengaluru, Karnataka</span></p>' +
           '</div>' +
         '</div>' +
         '<div class="footer-bottom-row d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 pt-4" style="font-size:.85rem">' +

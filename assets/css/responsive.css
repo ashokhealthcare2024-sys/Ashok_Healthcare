@@ -176,6 +176,12 @@
     font-size: 1rem;
   }
 
+  .main-header .dropdown-item {
+    min-height: 44px;
+    padding-top: 0.65rem;
+    padding-bottom: 0.65rem;
+  }
+
   .main-header .navbar-nav .desktop-nav-actions {
     display: none;
   }
@@ -381,5 +387,28 @@
   .main-header .navbar-collapse {
     padding-right: 1rem;
     padding-left: 1rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .footer-copyright {
+    padding-right: 64px;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-ah .footer-contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .footer-ah .footer-contact-item > i {
+    flex: 0 0 1em;
+    margin-right: 0 !important;
+  }
+
+  .footer-ah .footer-contact-item > span {
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 }
