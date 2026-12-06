@@ -1,0 +1,43 @@
+{
+  "organization": "Ashok Healthcare, Bengaluru",
+  "galleryPage": "about-us/gallery.html",
+  "galleryCollections": [
+    { "folder": "assets/images/gallery/gallery2/gallery_1/", "photos": 81, "videos": 12 },
+    { "folder": "assets/images/gallery/gallery2/gallery_2/", "photos": 22, "videos": 1 },
+    { "folder": "assets/images/gallery/gallery2/gallery_3/", "photos": 5, "videos": 0 }
+  ],
+  "menuFolders": [
+    "home/",
+    "about-us/",
+    "services/",
+    "physiotherapy/",
+    "medical-equipment/",
+    "products/",
+    "blogs/",
+    "contact-us/",
+    "legal/"
+  ],
+  "images": [
+    { "id": "hero-home-care", "folder": "assets/images/services_img/", "category": "nursing", "title": "Home Healthcare & Nursing Visit in Bangalore", "url": "assets/images/services_img/Professional%20Nursing%20Care%20at%20Home.webp", "usedOn": ["index.html", "home/index.html", "about-us/gallery.html"] },
+    { "id": "nursing-clinical-care", "folder": "assets/images/services_img/", "category": "nursing", "title": "Skilled Clinical Home Nursing & Vital Monitoring", "url": "assets/images/services_img/Professional%20Nursing%20Care%20at%20Home.webp", "usedOn": ["index.html", "services/index.html", "services/home-nursing.html", "blogs/catheter-care.html"] },
+    { "id": "elderly-bp-monitoring", "folder": "assets/images/services_img/", "category": "elderly-care", "title": "Elderly Vital Signs & Blood Pressure Monitoring at Home", "url": "assets/images/services_img/Elder%20Care%20Services.webp", "usedOn": ["index.html", "services/elderly-care.html", "services/diagnostics.html", "blogs/hiring-home-nurse-guide.html"] },
+    { "id": "elderly-care-checkup", "folder": "assets/images/gallery/gallery2/gallery_1/", "category": "elderly-care", "title": "Bedside Vital Monitoring & Routine Checkup", "url": "assets/images/gallery/gallery2/gallery_1/WhatsApp%20Image%202026-09-25%20at%207.47.11%20PM.webp", "usedOn": ["medical-equipment/index.html", "blogs/bedridden-patient-care.html"] },
+    { "id": "post-op-medication", "folder": "assets/images/gallery/gallery2/gallery_1/", "category": "nursing", "title": "Post-Operative Medication & Bedside Care", "url": "assets/images/gallery/gallery2/gallery_1/WhatsApp%20Image%202026-09-25%20at%207.47.11%20PM%20%281%29.webp", "usedOn": ["services/post-operative-care.html", "blogs/bedsore-prevention.html"] },
+    { "id": "palliative-compassion", "folder": "assets/images/services_img/", "category": "elderly-care", "title": "Compassionate Palliative & Assisted Care", "url": "assets/images/services_img/Elder%20Care%20Services.webp", "usedOn": ["services/palliative-care.html", "blogs/home-nurse-vs-attendant.html"] },
+    { "id": "about-companionship", "folder": "assets/images/services_img/", "category": "elderly-care", "title": "Senior Assisted Living & Daily Companionship", "url": "assets/images/services_img/Elder%20Care%20Services.webp", "usedOn": ["about-us/index.html", "products/index.html"] },
+    { "id": "senior-walker-mobility", "folder": "assets/images/gallery/gallery2/gallery_1/", "category": "rehabilitation", "title": "Geriatric Fall-Prevention & Walker Mobility Support", "url": "assets/images/gallery/gallery2/gallery_1/WhatsApp%20Image%202026-09-25%20at%207.47.38%20PM%20%282%29.webp", "usedOn": ["index.html", "physiotherapy/rehabilitation.html"] },
+    { "id": "physiotherapy-home", "folder": "assets/images/services_img/", "category": "rehabilitation", "title": "Physiotherapy Session by Licensed BPT Therapist", "url": "assets/images/services_img/Physiotherapy%20at%20Home.webp", "usedOn": ["index.html", "physiotherapy/index.html"] },
+    { "id": "ortho-rehab-strength", "folder": "assets/images/services_img/", "category": "rehabilitation", "title": "Orthopedic & Post-Surgical Joint Rehabilitation", "url": "assets/images/services_img/Specialized%20Rehabilitation%20%28Neuro%20%26%20Ortho%29.webp", "usedOn": ["physiotherapy/orthopedic-rehabilitation.html", "physiotherapy/rehabilitation.html"] },
+    { "id": "neuro-stroke-rehab", "folder": "assets/images/services_img/", "category": "rehabilitation", "title": "Stroke & Neurological Lower-Limb Rehabilitation", "url": "assets/images/services_img/Specialized%20Rehabilitation%20%28Neuro%20%26%20Ortho%29.webp", "usedOn": ["physiotherapy/neuro-rehabilitation.html", "medical-equipment/suction-machine.html", "blogs/post-stroke-exercises.html"] },
+    { "id": "spine-joint-pain", "folder": "assets/images/Physiotherapy Services/", "category": "rehabilitation", "title": "Shoulder, Cervical & Spine Pain Management", "url": "assets/images/Physiotherapy%20Services/Post-Surgery%20Joint%20Rehabilitation.webp", "usedOn": ["physiotherapy/rehabilitation.html"] },
+    { "id": "upper-limb-rehab", "folder": "assets/images/Physiotherapy Services/", "category": "rehabilitation", "title": "Upper-Limb Stretching & Functional Conditioning", "url": "assets/images/Physiotherapy%20Services/Sports%20Injury%20%26%20Kinetic%20Conditioning.webp", "usedOn": ["physiotherapy/rehabilitation.html"] },
+    { "id": "home-icu-monitor", "folder": "assets/images/equipment/", "category": "home-icu", "title": "Home ICU Multipara Cardiac & Vital Monitor", "url": "assets/images/equipment/Cardiac%20Monitors.webp", "usedOn": ["services/home-icu.html", "medical-equipment/patient-monitor.html", "products/index.html"] },
+    { "id": "motorized-hospital-bed", "folder": "assets/images/equipment/", "category": "equipment", "title": "Motorized Hospital & ICU Bed Setup", "url": "assets/images/equipment/3-Function%20Electric%20Hospital%20Bed.webp", "usedOn": ["medical-equipment/hospital-beds.html", "services/ambulance.html", "products/index.html"] },
+    { "id": "respiratory-bipap-icu", "folder": "assets/images/equipment/", "category": "home-icu", "title": "Respiratory Support — BiPAP, CPAP & Critical Airway Care", "url": "assets/images/equipment/BiPAP%20%20CPAP%20Machine.webp", "usedOn": ["medical-equipment/bipap-cpap.html", "blogs/tracheostomy-care.html", "products/index.html"] },
+    { "id": "oxygen-concentrator-therapy", "folder": "assets/images/equipment/", "category": "equipment", "title": "Home Oxygen Concentrator & Nasal Cannula Therapy", "url": "assets/images/equipment/Homemedix%20Oxygen%20Concentrator.webp", "usedOn": ["medical-equipment/oxygen-concentrator.html", "blogs/oxygen-safety-guide.html", "products/index.html"] },
+    { "id": "oxygen-cylinder-backup", "folder": "assets/images/equipment/", "category": "equipment", "title": "10L Oxygen & Backup Cylinder Therapy Support", "url": "assets/images/equipment/Medical%20Oxygen%20Cylinder.webp", "usedOn": ["products/index.html"] },
+    { "id": "oximeter-infusion-monitoring", "folder": "assets/images/equipment/", "category": "equipment", "title": "Infusion & Syringe Pump Equipment", "url": "assets/images/equipment/Infusion%20%26%20Syringe%20Pumps.webp", "usedOn": ["products/index.html"] },
+    { "id": "wheelchair-mobility", "folder": "assets/images/equipment/", "category": "equipment", "title": "Standard & Reclining Wheelchair Mobility Support", "url": "assets/images/equipment/Gemini_Generated_Image_7lik9w7lik9w7lik.webp", "usedOn": ["medical-equipment/wheelchair.html", "products/index.html"] },
+    { "id": "founder-leadership", "folder": "assets/images/founder.webp/", "category": "leadership", "title": "Clinical & Healthcare Operations Leadership", "url": "assets/images/founder.webp", "usedOn": ["index.html", "about-us/founder.html"] }
+  ]
+}
