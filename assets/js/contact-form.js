@@ -83,7 +83,7 @@
           '</div>' +
           '<div class="col-md-6">' +
             '<label for="phone-' + idPrefix + '">Mobile Number *</label>' +
-            '<input class="form-control" id="phone-' + idPrefix + '" name="mobileNumber" type="tel" inputmode="numeric" maxlength="14" placeholder="10-digit Indian mobile" required autocomplete="tel">' +
+            '<input class="form-control" id="phone-' + idPrefix + '" name="mobileNumber" type="tel" inputmode="numeric" minlength="10" maxlength="10" pattern="[0-9]{10}" placeholder="10-digit mobile number" required autocomplete="tel-national">' +
           '</div>' +
           '<div class="col-md-6">' +
             '<label for="email-' + idPrefix + '">Email Address</label>' +
@@ -131,7 +131,7 @@
     };
 
     var name = val("name");
-    var rawPhone = val("phone").replace(/[\s\-()]/g, "").replace(/^\+91/, "").replace(/^91(?=\d{10}$)/, "");
+    var rawPhone = val("phone");
     var email = val("email");
     var loc = val("loc");
     var svc = val("svc");
@@ -152,7 +152,7 @@
     }
 
     if (name.length < 3) return showError("Please enter the full name (at least 3 characters).");
-    if (!/^[6-9]\d{9}$/.test(rawPhone)) return showError("Please enter a valid 10-digit Indian mobile number starting with 6, 7, 8, or 9.");
+    if (!/^[6-9]\d{9}$/.test(rawPhone)) return showError("Please enter exactly 10 digits for an Indian mobile number starting with 6, 7, 8, or 9.");
     if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return showError("Please enter a valid email address, or leave the email field empty.");
     if (loc.length < 3) return showError("Please enter the patient's area/location in Bangalore.");
     if (!svc) return showError("Please select the required healthcare service.");
@@ -193,6 +193,13 @@
     document.querySelectorAll(".js-ah-enquiry-form").forEach(function (form) {
       if (form.dataset.bound === "1") return;
       form.dataset.bound = "1";
+      var phoneInput = form.querySelector('input[name="mobileNumber"]');
+      if (phoneInput) {
+        phoneInput.addEventListener("input", function () {
+          var digits = phoneInput.value.replace(/\D/g, "").slice(0, 10);
+          if (phoneInput.value !== digits) phoneInput.value = digits;
+        });
+      }
       form.addEventListener("submit", function (e) {
         e.preventDefault();
         validateAndSubmit(form);
