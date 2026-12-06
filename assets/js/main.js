@@ -82,14 +82,52 @@
   function initHomeEquipTabs() {
     var buttons = document.querySelectorAll(".js-home-equip-filter");
     if (!buttons.length) return;
+    var cards = document.querySelectorAll(".js-home-equip-item");
+    var pendingFilters = new WeakMap();
+    var motionQuery = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+
     buttons.forEach(function (btn) {
       btn.addEventListener("click", function () {
         var cat = btn.getAttribute("data-cat");
+        var filterDuration = motionQuery && motionQuery.matches ? 0 : 200;
         buttons.forEach(function (b) { b.classList.remove("active"); });
         btn.classList.add("active");
-        document.querySelectorAll(".js-home-equip-item").forEach(function (card) {
+        cards.forEach(function (card) {
           var show = cat === "all" || card.getAttribute("data-cat") === cat;
-          card.classList.toggle("d-none", !show);
+          var pending = pendingFilters.get(card);
+          if (pending) {
+            window.clearTimeout(pending);
+            pendingFilters.delete(card);
+          }
+
+          if (show) {
+            if (card.classList.contains("d-none")) {
+              card.classList.remove("d-none");
+              if (filterDuration) {
+                card.classList.add("is-filtering");
+                window.requestAnimationFrame(function () {
+                  card.classList.remove("is-filtering");
+                });
+              }
+            } else {
+              card.classList.remove("is-filtering");
+            }
+            return;
+          }
+
+          if (card.classList.contains("d-none")) return;
+          if (!filterDuration) {
+            card.classList.add("d-none");
+            card.classList.remove("is-filtering");
+            return;
+          }
+
+          card.classList.add("is-filtering");
+          pendingFilters.set(card, window.setTimeout(function () {
+            card.classList.add("d-none");
+            card.classList.remove("is-filtering");
+            pendingFilters.delete(card);
+          }, filterDuration));
         });
       });
     });
