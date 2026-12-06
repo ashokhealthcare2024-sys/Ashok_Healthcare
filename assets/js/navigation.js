@@ -40,28 +40,28 @@
                   '<div class="row g-2">' +
                     '<div class="col-lg-4">' +
                       '<div class="mega-title">Clinical Care at Home</div>' +
-                      '<a class="dropdown-item" href="' + BASE + 'services/home-nursing.html"><i class="bi bi-heart-pulse"></i>Professional Home Nursing</a>' +
-                      '<a class="dropdown-item" href="' + BASE + 'services/home-icu.html"><i class="bi bi-activity"></i>Home ICU &amp; Critical Care</a>' +
-                      '<a class="dropdown-item" href="' + BASE + 'services/elderly-care.html"><i class="bi bi-people"></i>Elderly Care &amp; Assisted Living</a>' +
-                      '<a class="dropdown-item" href="' + BASE + 'services/palliative-care.html"><i class="bi bi-flower1"></i>Palliative Care</a>' +
-                      '<a class="dropdown-item" href="' + BASE + 'services/post-operative-care.html"><i class="bi bi-bandage"></i>Post-Operative Care</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'services/home-nursing/"><i class="bi bi-heart-pulse"></i>Professional Home Nursing</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'services/home-icu/"><i class="bi bi-activity"></i>Home ICU &amp; Critical Care</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'services/elderly-care/"><i class="bi bi-people"></i>Elderly Care &amp; Assisted Living</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'services/palliative-care/"><i class="bi bi-flower1"></i>Palliative Care</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'services/post-operative-care/"><i class="bi bi-bandage"></i>Post-Operative Care</a>' +
                       '<a class="dropdown-item fw-bold" href="' + BASE + 'services/"><i class="bi bi-grid"></i>View All Services</a>' +
                     '</div>' +
                     '<div class="col-lg-4">' +
                       '<div class="mega-title">Rehab &amp; Coordination</div>' +
                       '<a class="dropdown-item" href="' + BASE + 'physiotherapy/"><i class="bi bi-person-arms-up"></i>Physiotherapy at Home</a>' +
-                      '<a class="dropdown-item" href="' + BASE + 'physiotherapy/rehabilitation.html"><i class="bi bi-diagram-3"></i>Neuro &amp; Ortho Rehabilitation</a>' +
-                      '<a class="dropdown-item" href="' + BASE + 'physiotherapy/neuro-rehabilitation.html"><i class="bi bi-lightning-charge"></i>Stroke &amp; Neuro Rehab</a>' +
-                      '<a class="dropdown-item" href="' + BASE + 'physiotherapy/orthopedic-rehabilitation.html"><i class="bi bi-universal-access"></i>Orthopedic Rehabilitation</a>' +
-                      '<a class="dropdown-item" href="' + BASE + 'services/ambulance.html"><i class="bi bi-truck"></i>Ambulance Services</a>' +
-                      '<a class="dropdown-item" href="' + BASE + 'services/diagnostics.html"><i class="bi bi-clipboard2-pulse"></i>Diagnostic Services</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'physiotherapy/rehabilitation/"><i class="bi bi-diagram-3"></i>Neuro &amp; Ortho Rehabilitation</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'physiotherapy/neuro-rehabilitation/"><i class="bi bi-lightning-charge"></i>Stroke &amp; Neuro Rehab</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'physiotherapy/orthopedic-rehabilitation/"><i class="bi bi-universal-access"></i>Orthopedic Rehabilitation</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'services/ambulance/"><i class="bi bi-truck"></i>Ambulance Services</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'services/diagnostics/"><i class="bi bi-clipboard2-pulse"></i>Diagnostic Services</a>' +
                     '</div>' +
                     '<div class="col-lg-4">' +
                       '<div class="mega-title">Home Medical Equipment</div>' +
-                      '<a class="dropdown-item" href="' + BASE + 'medical-equipment/oxygen-concentrator.html"><i class="bi bi-wind"></i>Oxygen Concentrators</a>' +
-                      '<a class="dropdown-item" href="' + BASE + 'medical-equipment/hospital-beds.html"><i class="bi bi-hospital"></i>Hospital &amp; ICU Beds</a>' +
-                      '<a class="dropdown-item" href="' + BASE + 'medical-equipment/bipap-cpap.html"><i class="bi bi-lungs"></i>BiPAP / CPAP Machines</a>' +
-                      '<a class="dropdown-item" href="' + BASE + 'medical-equipment/patient-monitor.html"><i class="bi bi-activity"></i>Patient Monitors</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'medical-equipment/oxygen-concentrator/"><i class="bi bi-wind"></i>Oxygen Concentrators</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'medical-equipment/hospital-beds/"><i class="bi bi-hospital"></i>Hospital &amp; ICU Beds</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'medical-equipment/bipap-cpap/"><i class="bi bi-lungs"></i>BiPAP / CPAP Machines</a>' +
+                      '<a class="dropdown-item" href="' + BASE + 'medical-equipment/patient-monitor/"><i class="bi bi-activity"></i>Patient Monitors</a>' +
                       '<a class="dropdown-item" href="' + BASE + 'products/"><i class="bi bi-box-seam"></i>Full Equipment Catalog</a>' +
                       '<div class="mega-cta-box mt-2">' +
                         '<div class="small fw-bold" style="color:var(--secondary)">Need help choosing care?</div>' +
@@ -112,36 +112,36 @@
             '<h6>Quick Links</h6>' +
             '<a href="' + BASE + '">Home</a>' +
             '<a href="' + BASE + 'about-us/">About Us</a>' +
-            '<a href="' + BASE + 'about-us/founder.html">Founder Profile</a>' +
+            '<a href="' + BASE + 'about-us/founder/">Founder Profile</a>' +
             '<a href="' + BASE + 'services/">All Services</a>' +
             '<a href="' + BASE + 'products/">Products Catalog</a>' +
-            '<a href="' + BASE + 'about-us/gallery.html">Image Gallery</a>' +
-            '<a href="' + BASE + 'about-us/faq.html">FAQs</a>' +
+            '<a href="' + BASE + 'about-us/gallery/">Image Gallery</a>' +
+            '<a href="' + BASE + 'about-us/faq/">FAQs</a>' +
             '<a href="' + BASE + 'blogs/">Healthcare Blogs</a>' +
-            '<a href="' + BASE + 'about-us/careers.html">Careers</a>' +
+            '<a href="' + BASE + 'about-us/careers/">Careers</a>' +
             '<a href="' + BASE + 'contact-us/">Contact Us</a>' +
           '</div>' +
           '<div class="col-lg-3 col-md-6 col-6">' +
             '<h6>Healthcare Services</h6>' +
-            '<a href="' + BASE + 'services/home-nursing.html">Professional Home Nursing</a>' +
-            '<a href="' + BASE + 'services/home-icu.html">Home ICU &amp; Critical Care</a>' +
-            '<a href="' + BASE + 'services/elderly-care.html">Elderly Care &amp; Assisted Living</a>' +
-            '<a href="' + BASE + 'services/palliative-care.html">Palliative Care</a>' +
-            '<a href="' + BASE + 'services/post-operative-care.html">Post-Operative Care</a>' +
+            '<a href="' + BASE + 'services/home-nursing/">Professional Home Nursing</a>' +
+            '<a href="' + BASE + 'services/home-icu/">Home ICU &amp; Critical Care</a>' +
+            '<a href="' + BASE + 'services/elderly-care/">Elderly Care &amp; Assisted Living</a>' +
+            '<a href="' + BASE + 'services/palliative-care/">Palliative Care</a>' +
+            '<a href="' + BASE + 'services/post-operative-care/">Post-Operative Care</a>' +
             '<a href="' + BASE + 'physiotherapy/">Physiotherapy at Home</a>' +
-            '<a href="' + BASE + 'physiotherapy/rehabilitation.html">Neuro &amp; Ortho Rehabilitation</a>' +
-            '<a href="' + BASE + 'services/ambulance.html">Ambulance Services</a>' +
-            '<a href="' + BASE + 'services/diagnostics.html">Diagnostic Services</a>' +
+            '<a href="' + BASE + 'physiotherapy/rehabilitation/">Neuro &amp; Ortho Rehabilitation</a>' +
+            '<a href="' + BASE + 'services/ambulance/">Ambulance Services</a>' +
+            '<a href="' + BASE + 'services/diagnostics/">Diagnostic Services</a>' +
           '</div>' +
           '<div class="col-lg-4 col-md-6">' +
             '<h6>Equipment &amp; Contact</h6>' +
             '<a href="' + BASE + 'medical-equipment/">Medical Equipment Rental &amp; Sales</a>' +
-            '<a href="' + BASE + 'medical-equipment/oxygen-concentrator.html">Oxygen Concentrators (5L &amp; 10L)</a>' +
-            '<a href="' + BASE + 'medical-equipment/hospital-beds.html">Motorized Hospital &amp; ICU Beds</a>' +
-            '<a href="' + BASE + 'medical-equipment/bipap-cpap.html">BiPAP / CPAP Machines</a>' +
-            '<a href="' + BASE + 'medical-equipment/patient-monitor.html">Patient Monitors</a>' +
-            '<a href="' + BASE + 'medical-equipment/wheelchair.html">Wheelchairs</a>' +
-            '<a href="' + BASE + 'medical-equipment/suction-machine.html">Suction Machines</a>' +
+            '<a href="' + BASE + 'medical-equipment/oxygen-concentrator/">Oxygen Concentrators (5L &amp; 10L)</a>' +
+            '<a href="' + BASE + 'medical-equipment/hospital-beds/">Motorized Hospital &amp; ICU Beds</a>' +
+            '<a href="' + BASE + 'medical-equipment/bipap-cpap/">BiPAP / CPAP Machines</a>' +
+            '<a href="' + BASE + 'medical-equipment/patient-monitor/">Patient Monitors</a>' +
+            '<a href="' + BASE + 'medical-equipment/wheelchair/">Wheelchairs</a>' +
+            '<a href="' + BASE + 'medical-equipment/suction-machine/">Suction Machines</a>' +
             '<p class="mt-3 mb-1" style="font-size:.9rem"><i class="bi bi-telephone-fill me-2" style="color:#5EEAD4"></i>Phone: <a href="tel:+917829753538" class="inline-link text-white">+91 78297 53538</a></p>' +
             '<p class="mb-1" style="font-size:.9rem"><i class="bi bi-whatsapp me-2" style="color:#5EEAD4"></i>WhatsApp: <a href="https://wa.me/917829753538" target="_blank" rel="noopener" class="inline-link text-white">+91 78297 53538</a></p>' +
             '<p class="mb-1" style="font-size:.9rem"><i class="bi bi-envelope me-2" style="color:#5EEAD4"></i>Enquiries: <a href="' + BASE + 'contact-us/" class="inline-link text-white">Online Enquiry Form</a></p>' +
@@ -151,9 +151,9 @@
         '<div class="footer-bottom-row d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 pt-4" style="font-size:.85rem">' +
           '<span class="footer-copyright">&copy; <span class="js-year">2026</span> Ashok Healthcare, Bengaluru. All rights reserved.</span>' +
           '<span class="footer-legal-links d-flex gap-3 flex-wrap justify-content-center">' +
-            '<a href="' + BASE + 'legal/privacy-policy.html" class="inline-link">Privacy Policy</a>' +
-            '<a href="' + BASE + 'legal/terms-of-service.html" class="inline-link">Terms &amp; Conditions</a>' +
-            '<a href="' + BASE + 'legal/medical-disclaimer.html" class="inline-link">Medical Disclaimer</a>' +
+            '<a href="' + BASE + 'legal/privacy-policy/" class="inline-link">Privacy Policy</a>' +
+            '<a href="' + BASE + 'legal/terms-of-service/" class="inline-link">Terms &amp; Conditions</a>' +
+            '<a href="' + BASE + 'legal/medical-disclaimer/" class="inline-link">Medical Disclaimer</a>' +
             '<a href="' + BASE + 'sitemap.xml" class="inline-link">Sitemap</a>' +
           '</span>' +
         '</div>' +
